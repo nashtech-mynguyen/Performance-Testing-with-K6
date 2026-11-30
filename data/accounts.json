@@ -1,0 +1,12 @@
+[
+  { "username": "k6_demo_user01", "password": "Password123!" },
+  { "username": "k6_demo_user02", "password": "Password123!" },
+  { "username": "k6_demo_user03", "password": "Password123!" },
+  { "username": "k6_demo_user04", "password": "Password123!" },
+  { "username": "k6_demo_user05", "password": "Password123!" },
+  { "username": "k6_demo_user06", "password": "Password123!" },
+  { "username": "k6_demo_user07", "password": "Password123!" },
+  { "username": "k6_demo_user08", "password": "Password123!" },
+  { "username": "k6_demo_user09", "password": "Password123!" },
+  { "username": "k6_demo_user10", "password": "Password123!" }
+]

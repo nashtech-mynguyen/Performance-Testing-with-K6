@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated k6 reports
+reports/
+
+# Agent tooling
+.agent/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
