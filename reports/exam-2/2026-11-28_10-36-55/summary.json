@@ -1,0 +1,479 @@
+{
+  "state": {
+    "isStdOutTTY": false,
+    "isStdErrTTY": false,
+    "testRunDurationMs": 44403.9808
+  },
+  "metrics": {
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "med": 0.7849999999999999,
+        "max": 23.0526,
+        "p(90)": 7.04976,
+        "p(95)": 8.745739999999994,
+        "avg": 2.4442015765765768
+      }
+    },
+    "http_req_failed{scenario:register_scenario}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 5
+      },
+      "thresholds": {
+        "rate<0.05": {
+          "ok": true
+        }
+      }
+    },
+    "iterations{scenario:register_scenario}": {
+      "thresholds": {
+        "count==5": {
+          "ok": true
+        }
+      },
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 5,
+        "rate": 0.11260251693469789
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "max": 15,
+        "value": 15,
+        "min": 15
+      }
+    },
+    "demoblaze_exam2_registrations": {
+      "contains": "default",
+      "values": {
+        "count": 5,
+        "rate": 0.11260251693469789
+      },
+      "type": "counter"
+    },
+    "http_req_waiting": {
+      "contains": "time",
+      "values": {
+        "min": 48.4564,
+        "med": 265.47865,
+        "max": 2073.6847,
+        "p(90)": 521.3558199999997,
+        "p(95)": 683.2687099999996,
+        "avg": 296.80055180180193
+      },
+      "type": "trend"
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 1570.0994300000023,
+        "p(95)": 2686.976900000001,
+        "avg": 907.7106804054056,
+        "min": 561.8301,
+        "med": 653.481,
+        "max": 3562.6985
+      }
+    },
+    "http_req_duration{scenario:register_scenario}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 1624.3080999999997,
+        "min": 1535.0414,
+        "med": 1605.4271,
+        "max": 1745.386,
+        "p(90)": 1724.69256,
+        "p(95)": 1735.03928
+      },
+      "thresholds": {
+        "p(95)<3000": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 444
+      },
+      "thresholds": {
+        "rate<0.05": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_duration{scenario:login_cart_scenario}": {
+      "values": {
+        "avg": 283.4895456876456,
+        "min": 54.0904,
+        "med": 264.5041,
+        "max": 2075.2271,
+        "p(90)": 434.5302199999999,
+        "p(95)": 611.0051399999999
+      },
+      "thresholds": {
+        "p(95)<3000": {
+          "ok": true
+        }
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 95570,
+        "rate": 2152.2845086898155
+      }
+    },
+    "dropped_iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 8,
+        "rate": 0.18016402709551663
+      }
+    },
+    "http_req_failed{scenario:login_cart_scenario}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 429
+      },
+      "thresholds": {
+        "rate<0.05": {
+          "ok": true
+        }
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 444,
+        "rate": 9.999103503801173
+      }
+    },
+    "vus": {
+      "contains": "default",
+      "values": {
+        "value": 2,
+        "min": 0,
+        "max": 10
+      },
+      "type": "gauge"
+    },
+    "demoblaze_exam2_cart_records": {
+      "contains": "default",
+      "values": {
+        "count": 143,
+        "rate": 3.2204319843323597
+      },
+      "type": "counter"
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 148,
+        "rate": 3.3330345012670577
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 0,
+        "max": 81.4513,
+        "p(90)": 0,
+        "p(95)": 48.714624999999984,
+        "avg": 3.484850675675675,
+        "min": 0
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "contains": "time",
+      "values": {
+        "p(90)": 524.4862599999998,
+        "p(95)": 685.1192199999997,
+        "avg": 299.64803130630617,
+        "min": 54.0904,
+        "med": 266.48595,
+        "max": 2075.2271
+      },
+      "type": "trend"
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 0,
+        "max": 374.2164,
+        "p(90)": 0,
+        "p(95)": 69.14943499999994,
+        "avg": 6.549759684684684,
+        "min": 0
+      }
+    },
+    "data_received": {
+      "contains": "data",
+      "values": {
+        "count": 883086,
+        "rate": 19887.541253958923
+      },
+      "type": "counter"
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.403277927927928,
+        "min": 0,
+        "med": 0.42485,
+        "max": 3.998,
+        "p(90)": 1.0012,
+        "p(95)": 1.0307799999999996
+      }
+    },
+    "http_req_duration": {
+      "thresholds": {
+        "p(95)<3000": {
+          "ok": true
+        }
+      },
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 54.0904,
+        "med": 266.48595,
+        "max": 2075.2271,
+        "p(90)": 524.4862599999998,
+        "p(95)": 685.1192199999997,
+        "avg": 299.64803130630617
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 10.138095045045045,
+        "min": 0,
+        "med": 0,
+        "max": 435.7777,
+        "p(90)": 0,
+        "p(95)": 117.97131499999999
+      }
+    },
+    "demoblaze_exam2_flow_iterations": {
+      "values": {
+        "rate": 3.2204319843323597,
+        "count": 143
+      },
+      "type": "counter",
+      "contains": "default"
+    },
+    "group_duration": {
+      "values": {
+        "min": 54.0904,
+        "med": 267.19855,
+        "max": 2181.7283,
+        "p(90)": 531.75724,
+        "p(95)": 731.2826899999957,
+        "avg": 309.4808949308757
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "checks": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 1,
+        "passes": 745,
+        "fails": 0
+      }
+    }
+  },
+  "setup_data": [
+    {
+      "password": "Password123!",
+      "username": "k6_demo_user01_e2_1795862220181_0"
+    },
+    {
+      "password": "Password123!",
+      "username": "k6_demo_user02_e2_1795862220181_1"
+    },
+    {
+      "password": "Password123!",
+      "username": "k6_demo_user03_e2_1795862220181_2"
+    },
+    {
+      "password": "Password123!",
+      "username": "k6_demo_user04_e2_1795862220181_3"
+    },
+    {
+      "password": "Password123!",
+      "username": "k6_demo_user05_e2_1795862220181_4"
+    },
+    {
+      "password": "Password123!",
+      "username": "k6_demo_user06_e2_1795862220181_5"
+    },
+    {
+      "password": "Password123!",
+      "username": "k6_demo_user07_e2_1795862220181_6"
+    },
+    {
+      "password": "Password123!",
+      "username": "k6_demo_user08_e2_1795862220181_7"
+    },
+    {
+      "password": "Password123!",
+      "username": "k6_demo_user09_e2_1795862220181_8"
+    },
+    {
+      "password": "Password123!",
+      "username": "k6_demo_user10_e2_1795862220181_9"
+    }
+  ],
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [
+      {
+        "checks": [
+          {
+            "path": "::setup::signup status is 200",
+            "id": "00a0b7e937683089079bb097a1b0f365",
+            "passes": 10,
+            "fails": 0,
+            "name": "signup status is 200"
+          },
+          {
+            "fails": 0,
+            "name": "signup has no errorMessage",
+            "path": "::setup::signup has no errorMessage",
+            "id": "8cb74451eb1e9c0d48c79be3eb6b5fde",
+            "passes": 10
+          }
+        ],
+        "name": "setup",
+        "path": "::setup",
+        "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+        "groups": []
+      },
+      {
+        "name": "Exam 02 - Register New Account",
+        "path": "::Exam 02 - Register New Account",
+        "id": "e6ffa0aa5454a2704355fc1eef46b361",
+        "groups": [],
+        "checks": [
+            {
+              "fails": 0,
+              "name": "signup status is 200",
+              "path": "::Exam 02 - Register New Account::signup status is 200",
+              "id": "f692a5e43174d6c2c89e818d44bdb5b3",
+              "passes": 5
+            },
+            {
+              "name": "signup has no errorMessage",
+              "path": "::Exam 02 - Register New Account::signup has no errorMessage",
+              "id": "c09f46e7a9399dc2e0b90e688f54166c",
+              "passes": 5,
+              "fails": 0
+            }
+          ]
+      },
+      {
+        "name": "Exam 02 - 1. Login",
+        "path": "::Exam 02 - 1. Login",
+        "id": "b801feaa9d8688c4347b473e1b6dfef3",
+        "groups": [],
+        "checks": [
+            {
+              "name": "login status is 200",
+              "path": "::Exam 02 - 1. Login::login status is 200",
+              "id": "85efb2186781d5d0255c4797d4caef5a",
+              "passes": 143,
+              "fails": 0
+            },
+            {
+              "fails": 0,
+              "name": "login returned Auth_token",
+              "path": "::Exam 02 - 1. Login::login returned Auth_token",
+              "id": "bc93db1df1d9700353f0740e3dfe0438",
+              "passes": 143
+            }
+          ]
+      },
+      {
+        "name": "Exam 02 - 2. Create Cart Record",
+        "path": "::Exam 02 - 2. Create Cart Record",
+        "id": "de4d785f35d78c5de280ae46aeca052e",
+        "groups": [],
+        "checks": [
+            {
+              "name": "addtocart status is 200",
+              "path": "::Exam 02 - 2. Create Cart Record::addtocart status is 200",
+              "id": "1810dae478628363f56182f3b60d8972",
+              "passes": 143,
+              "fails": 0
+            },
+            {
+              "name": "addtocart no error",
+              "path": "::Exam 02 - 2. Create Cart Record::addtocart no error",
+              "id": "403d1803de0b08b75bdf5d7f3ea3f628",
+              "passes": 143,
+              "fails": 0
+            }
+          ]
+      },
+      {
+        "name": "Exam 02 - 3. Logout",
+        "path": "::Exam 02 - 3. Logout",
+        "id": "eb53311b782368612761125142fb1ee1",
+        "groups": [],
+        "checks": [
+            {
+              "name": "logout home status is 200",
+              "path": "::Exam 02 - 3. Logout::logout home status is 200",
+              "id": "f08f3e4ec3bbae3928fb93db31dac844",
+              "passes": 143,
+              "fails": 0
+            }
+          ]
+      }
+    ],
+    "checks": []
+  },
+  "options": {
+    "noColor": false,
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)"
+    ],
+    "summaryTimeUnit": ""
+  }
+}

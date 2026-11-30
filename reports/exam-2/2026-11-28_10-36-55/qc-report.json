@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-28_10-36-55",
+  "k6_version": "k6.exe v0.55.0 (commit/90bb9415d0, go1.23.3, windows/amd64)",
+  "exam": "exam-2",
+  "title": "Examination 02 - DemoBlaze (Cart Record)",
+  "target": "https://www.demoblaze.com",
+  "scope": "register_scenario (5 shared-iterations) + login_cart_scenario (5 req/s for 30s, max 10 VUs)",
+  "generated_at": "2026-11-28T10:37:44.583Z",
+  "duration_seconds": 44.4,
+  "passed": true,
+  "requirements": [
+    {
+      "id": "REQ-2.1",
+      "label": "Register 5 accounts once (5 VUs, 5 shared iterations)",
+      "actual": "5 registrations across 5 iterations",
+      "passed": true
+    },
+    {
+      "id": "REQ-2.2",
+      "label": "Login -> create cart record -> logout at 5 iterations/s for 30s (max 10 VUs)",
+      "actual": "143 created cart records across 143 iterations",
+      "passed": true
+    },
+    {
+      "id": "REQ-2.3",
+      "label": "All functional checks pass with zero failures",
+      "actual": "745/745 checks passed",
+      "passed": true
+    }
+  ],
+  "thresholds": {
+    "http_req_failed{scenario:register_scenario}: rate<0.05": {
+      "metric": "http_req_failed{scenario:register_scenario}",
+      "condition": "rate<0.05",
+      "ok": true
+    },
+    "iterations{scenario:register_scenario}: count==5": {
+      "metric": "iterations{scenario:register_scenario}",
+      "condition": "count==5",
+      "ok": true
+    },
+    "http_req_duration{scenario:register_scenario}: p(95)<3000": {
+      "metric": "http_req_duration{scenario:register_scenario}",
+      "condition": "p(95)<3000",
+      "ok": true
+    },
+    "http_req_failed: rate<0.05": {
+      "metric": "http_req_failed",
+      "condition": "rate<0.05",
+      "ok": true
+    },
+    "http_req_duration{scenario:login_cart_scenario}: p(95)<3000": {
+      "metric": "http_req_duration{scenario:login_cart_scenario}",
+      "condition": "p(95)<3000",
+      "ok": true
+    },
+    "http_req_failed{scenario:login_cart_scenario}: rate<0.05": {
+      "metric": "http_req_failed{scenario:login_cart_scenario}",
+      "condition": "rate<0.05",
+      "ok": true
+    },
+    "http_req_duration: p(95)<3000": {
+      "metric": "http_req_duration",
+      "condition": "p(95)<3000",
+      "ok": true
+    }
+  },
+  "summary": {
+    "vus_max": 15,
+    "iterations": 148,
+    "http_requests": 444,
+    "http_req_per_sec": 10,
+    "http_error_rate_percent": 0,
+    "http_failed_requests": 0,
+    "checks_passed": 745,
+    "checks_failed": 0,
+    "checks_pass_rate_percent": 100
+  },
+  "latency_ms": {
+    "min": 54.09,
+    "avg": 299.65,
+    "med": 266.49,
+    "p90": 524.49,
+    "p95": 685.12,
+    "max": 2075.23
+  },
+  "custom_metrics": {
+    "iterations{scenario:register_scenario}": 5,
+    "demoblaze_exam2_registrations": 5,
+    "dropped_iterations": 8,
+    "demoblaze_exam2_cart_records": 143,
+    "demoblaze_exam2_flow_iterations": 143
+  },
+  "root_group_checks": [
+    {
+      "group": "setup",
+      "checks": [
+        {
+          "name": "signup status is 200",
+          "passes": 10,
+          "fails": 0
+        },
+        {
+          "name": "signup has no errorMessage",
+          "passes": 10,
+          "fails": 0
+        }
+      ]
+    },
+    {
+      "group": "Exam 02 - Register New Account",
+      "checks": [
+        {
+          "name": "signup status is 200",
+          "passes": 5,
+          "fails": 0
+        },
+        {
+          "name": "signup has no errorMessage",
+          "passes": 5,
+          "fails": 0
+        }
+      ]
+    },
+    {
+      "group": "Exam 02 - 1. Login",
+      "checks": [
+        {
+          "name": "login status is 200",
+          "passes": 143,
+          "fails": 0
+        },
+        {
+          "name": "login returned Auth_token",
+          "passes": 143,
+          "fails": 0
+        }
+      ]
+    },
+    {
+      "group": "Exam 02 - 2. Create Cart Record",
+      "checks": [
+        {
+          "name": "addtocart status is 200",
+          "passes": 143,
+          "fails": 0
+        },
+        {
+          "name": "addtocart no error",
+          "passes": 143,
+          "fails": 0
+        }
+      ]
+    },
+    {
+      "group": "Exam 02 - 3. Logout",
+      "checks": [
+        {
+          "name": "logout home status is 200",
+          "passes": 143,
+          "fails": 0
+        }
+      ]
+    }
+  ]
+}

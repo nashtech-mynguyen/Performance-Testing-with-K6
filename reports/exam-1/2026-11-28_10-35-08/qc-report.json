@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-28_10-35-08",
+  "k6_version": "k6.exe v0.55.0 (commit/90bb9415d0, go1.23.3, windows/amd64)",
+  "exam": "exam-1",
+  "title": "Examination 01 - DemoBlaze",
+  "target": "https://www.demoblaze.com",
+  "scope": "register_users (ramping-vus) + login_browse_cart (10 VUs x 5 iterations)",
+  "generated_at": "2026-11-28T10:36:54.785Z",
+  "duration_seconds": 102.44,
+  "passed": true,
+  "requirements": [
+    {
+      "id": "REQ-1.1",
+      "label": "Register new accounts during ramp/hold phase (5 VUs: 10s up, 1m hold, 10s down)",
+      "actual": "245 successful registrations",
+      "passed": true
+    },
+    {
+      "id": "REQ-1.2",
+      "label": "Login and browse products for 10 VUs x 5 iterations (50 total iterations)",
+      "actual": "50 completed shopping iterations",
+      "passed": true
+    },
+    {
+      "id": "REQ-1.3",
+      "label": "Some users add a product to cart (~50% of shopping iterations)",
+      "actual": "26/50 persisted cart additions",
+      "passed": true
+    },
+    {
+      "id": "REQ-1.4",
+      "label": "All functional checks pass with zero failures",
+      "actual": "912/912 checks passed",
+      "passed": true
+    }
+  ],
+  "thresholds": {
+    "iterations{scenario:login_browse_cart}: count==50": {
+      "metric": "iterations{scenario:login_browse_cart}",
+      "condition": "count==50",
+      "ok": true
+    },
+    "http_req_duration: p(95)<3000": {
+      "metric": "http_req_duration",
+      "condition": "p(95)<3000",
+      "ok": true
+    },
+    "http_req_duration{scenario:login_browse_cart}: p(95)<3000": {
+      "metric": "http_req_duration{scenario:login_browse_cart}",
+      "condition": "p(95)<3000",
+      "ok": true
+    },
+    "http_req_duration{scenario:register_users}: p(95)<3000": {
+      "metric": "http_req_duration{scenario:register_users}",
+      "condition": "p(95)<3000",
+      "ok": true
+    },
+    "http_req_failed{scenario:register_users}: rate<0.05": {
+      "metric": "http_req_failed{scenario:register_users}",
+      "condition": "rate<0.05",
+      "ok": true
+    },
+    "http_req_failed: rate<0.05": {
+      "metric": "http_req_failed",
+      "condition": "rate<0.05",
+      "ok": true
+    },
+    "http_req_failed{scenario:login_browse_cart}: rate<0.05": {
+      "metric": "http_req_failed{scenario:login_browse_cart}",
+      "condition": "rate<0.05",
+      "ok": true
+    }
+  },
+  "summary": {
+    "vus_max": 10,
+    "iterations": 295,
+    "http_requests": 531,
+    "http_req_per_sec": 5.18,
+    "http_error_rate_percent": 0,
+    "http_failed_requests": 0,
+    "checks_passed": 912,
+    "checks_failed": 0,
+    "checks_pass_rate_percent": 100
+  },
+  "latency_ms": {
+    "min": 54.97,
+    "avg": 319.17,
+    "med": 270.22,
+    "p90": 545.69,
+    "p95": 607.34,
+    "max": 1730.57
+  },
+  "custom_metrics": {
+    "iterations{scenario:login_browse_cart}": 50,
+    "demoblaze_cart_additions": 26,
+    "demoblaze_registrations": 245
+  },
+  "root_group_checks": [
+    {
+      "group": "setup",
+      "checks": [
+        {
+          "name": "signup status is 200",
+          "passes": 10,
+          "fails": 0
+        },
+        {
+          "name": "signup has no errorMessage",
+          "passes": 10,
+          "fails": 0
+        }
+      ]
+    },
+    {
+      "group": "Exam 01 - Register New Account",
+      "checks": [
+        {
+          "name": "signup status is 200",
+          "passes": 245,
+          "fails": 0
+        },
+        {
+          "name": "signup has no errorMessage",
+          "passes": 245,
+          "fails": 0
+        }
+      ]
+    },
+    {
+      "group": "Exam 01 - 1. Login",
+      "checks": [
+        {
+          "name": "login status is 200",
+          "passes": 50,
+          "fails": 0
+        },
+        {
+          "name": "login returned Auth_token",
+          "passes": 50,
+          "fails": 0
+        }
+      ]
+    },
+    {
+      "group": "Exam 01 - 2. Browse Products",
+      "checks": [
+        {
+          "name": "home page 200",
+          "passes": 50,
+          "fails": 0
+        },
+        {
+          "name": "entries status is 200",
+          "passes": 50,
+          "fails": 0
+        },
+        {
+          "name": "entries has items",
+          "passes": 50,
+          "fails": 0
+        },
+        {
+          "name": "category status is 200",
+          "passes": 50,
+          "fails": 0
+        },
+        {
+          "name": "view product status is 200",
+          "passes": 50,
+          "fails": 0
+        }
+      ]
+    },
+    {
+      "group": "Exam 01 - 3. Add to Shopping Cart",
+      "checks": [
+        {
+          "name": "addtocart status is 200",
+          "passes": 26,
+          "fails": 0
+        },
+        {
+          "name": "addtocart no error",
+          "passes": 26,
+          "fails": 0
+        }
+      ]
+    }
+  ]
+}
